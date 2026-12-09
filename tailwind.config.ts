@@ -139,8 +139,6 @@ const config: Config = {
         stat: 'var(--text-stat)', // 32px: stat numbers
         heading: 'var(--text-heading)', // 32px
         title: 'var(--text-title)', // 42px
-        display: 'var(--text-display)', // 40px: cover headline, phones
-        'display-lg': 'var(--text-display-lg)', // 64px: cover headline, md and up
         'seq-hero': 'var(--text-seq-hero)', // graduation sequence, grows with the screen
         'seq-title': 'var(--text-seq-title)',
         'seq-number': 'var(--text-seq-number)',
@@ -169,7 +167,6 @@ const config: Config = {
         control: 'var(--size-control)', // 44px, minimum touch target
         'control-lg': 'var(--size-control-lg)', // 52px
         sidebar: 'var(--size-sidebar)', // 248px
-        'calendar-preview': 'var(--size-calendar-preview)', // 768px: cover page preview
         avatar: 'var(--size-avatar)', // 36px
         'brand-mark': 'var(--size-brand-mark)', // 30px
         'tab-icon': 'var(--size-tab-icon)', // 22px

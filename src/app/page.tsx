@@ -1,5 +1,10 @@
-import { Landing } from '@/views/Landing'
+import { RedirectIfAuthed } from '@/components/layout/guards'
+import { Login } from '@/views/Login'
 
 export default function RootPage() {
-  return <Landing />
+  return (
+    <RedirectIfAuthed>
+      <Login />
+    </RedirectIfAuthed>
+  )
 }

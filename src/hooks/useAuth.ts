@@ -14,8 +14,7 @@ interface AuthState {
   user: UserProfileResponse | null
   isLoading: boolean
   error: string | null
-  // True after the user signs out on purpose, so the guards send them to the cover page
-  // rather than to sign in
+  // True after the user signs out on purpose, so the guards send them to / rather than /login
   hasSignedOut: boolean
 }
 

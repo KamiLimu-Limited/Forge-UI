@@ -20,12 +20,12 @@ function FullScreenSpinner() {
   )
 }
 
-// Where a signed-out visitor goes: the cover page after signing out, otherwise sign in
+// Both addresses show sign in. Signing out lands on the bare address rather than /login.
 function signedOutHome(hasSignedOut: boolean): string {
   return hasSignedOut ? '/' : '/login'
 }
 
-// Sends signed-out visitors to sign in, or to the cover page if they just signed out
+// Sends signed-out visitors to sign in
 export function RequireAuth({ children }: GuardProps) {
   const { isAuthenticated, isLoading, hasSignedOut } = useAuth()
   const router = useRouter()

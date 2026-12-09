@@ -8,7 +8,14 @@ import '@/styles/global.css'
 export const metadata: Metadata = {
   title: 'KamiLimu Dashboard',
   description: 'The operational backbone of the KamiLimu mentorship programme.',
-  icons: { icon: '/logos/favicon.png', apple: '/logos/apple-touch-icon.png' },
+  // The SVG comes last so browsers that read it pick it, and it turns white in dark tabs
+  icons: {
+    icon: [
+      { url: '/logos/favicon.png', sizes: '48x48', type: 'image/png' },
+      { url: '/logos/favicon.svg', type: 'image/svg+xml' },
+    ],
+    apple: '/logos/apple-touch-icon.png',
+  },
 }
 
 interface RootLayoutProps {

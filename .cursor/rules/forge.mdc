@@ -38,8 +38,8 @@ You are working on the Forge frontend: the mentorship management system for the 
 
 ```tsx
 // WRONG
-style={{ color: '#00b4c2' }}
-className="text-[#00b4c2]"
+style={{ color: '#00aebb' }}
+className="text-[#00aebb]"
 style={{ marginTop: '16px' }}
 
 // CORRECT

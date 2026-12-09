@@ -59,8 +59,8 @@ All colours, font sizes, spacing, border radii, shadows, and transitions come fr
 **Never hardcode a hex value:**
 ```typescript
 // WRONG
-style={{ color: '#00b4c2' }}
-className="text-[#00b4c2]"
+style={{ color: '#00aebb' }}
+className="text-[#00aebb]"
 
 // CORRECT
 className="text-teal-500"

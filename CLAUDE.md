@@ -118,7 +118,7 @@ Every `/dashboard` route is built. `src/app/dashboard/layout.tsx` wraps them in 
 
 | Route | Screen | Who |
 | --- | --- | --- |
-| `/` | `views/Landing.tsx` | Cover page, signed out |
+| `/` | `views/Login.tsx` | Sign in, the same screen as `/login` |
 | `/dashboard` | `views/DashboardHome.tsx`: mentee `views/mentee/Home.tsx`, 1:1 peer mentor `views/peerMentor/MyMentees.tsx`, ICT peer mentor `views/ictPeerMentor/MyTrack.tsx`, alumni `views/alumni/AlumniHome.tsx` | The active view's role |
 | `/dashboard/progress` | `views/mentee/Progress.tsx` | Mentee |
 | `/dashboard/sessions` | `views/mentee/Sessions.tsx` | Mentee, peer mentors |
@@ -238,8 +238,8 @@ export function ComponentName({ prop1, prop2 }: ComponentNameProps) {
 **Never hardcode a hex value:**
 ```typescript
 // WRONG
-style={{ color: '#00b4c2' }}
-className="text-[#00b4c2]"
+style={{ color: '#00aebb' }}
+className="text-[#00aebb]"
 
 // CORRECT
 className="text-teal-500"
@@ -267,19 +267,32 @@ className="flex-col md:flex-row"
 
 The brand uses two primary colours throughout the UI:
 
-- Teal `#00b4c2` — the KamiLimu signature colour. All primary actions, buttons, links, active states.
+- Teal `#00aebb` — the KamiLimu signature colour, from the logo. All primary actions, buttons, links, active states.
 - Black `#050505` — primary text and strong UI elements
 - Ivory `#f8f9f0` — light mode page backgrounds and surfaces
 - Auburn `#ac3931` — danger and at-risk states
-- Gamboge `#eaa000` — warning states
+- Gamboge (amber) `#ffad01` — the logo's second brand colour. Warning states, the Personal Development pillar and the graduation sequence
 - Cal Poly Green `#214e34` — success and on-track states
 - Indigo `#1b4864` — informational and secondary states
 
 All of these are defined as tokens in global.css. Use the token names, not the hex values.
 
+### KamiLimu logo
+
+The files are in `public/logos/`. Render the logo only through `KamiLimuLogo` (`src/components/layout/KamiLimuLogo.tsx`). It shows `kamilimu-logo.svg` (full colour) in light mode and `kamilimu-logo-white.svg` in dark mode, or always the white file with `tone="light"`.
+
+- The full logo (the KL mark beside "KamiLimu" over "Limited", about 4.3:1) is the only logo in the app: sign in, activation and password screens (`AuthLayout`), the `AppShell` and `AdminShell` header (`Brand`, linking home with the label "KamiLimu home") and the graduation sequence (`tone="light"`).
+- The KL mark on its own is only for the favicon and the Apple touch icon. Do not use it in the UI.
+- Light surfaces use the full colour files and dark surfaces use the white ones. The black files from the logo pack are not used.
+- Alt text for every logo image is "KamiLimu". The product name in copy and page titles is "KamiLimu". Never show "Forge" anywhere a user can see.
+- The SVGs render through `next/image` with `unoptimized`. Do not turn on `dangerouslyAllowSVG`.
+- `favicon.png` (48px, transparent), `favicon.svg` (turns white in dark browser tabs) and `apple-touch-icon.png` (180px, on ivory) are made from the KL mark.
+
+**Amber is never text on a light surface.** `#ffad01` is under 2:1 on white or ivory. Use it as a fill, dot, bar or border, as text on a dark surface, or under black text. Warning text uses `text-warning-text` (`#7c4e00` in light mode).
+
 ### KamiLimu Brand Fonts
 
-- JetBrains Mono — headings, page titles, card titles, the brand wordmark, buttons and numbers
+- JetBrains Mono — headings, page titles, card titles, buttons and numbers
 - Hind Guntur — body text, labels, table cells, hints and descriptions
 
 JetBrains Mono is loaded with `next/font/google` and Hind Guntur with `next/font/local`, both in `src/app/fonts.ts`. Use `font-mono` for JetBrains Mono and `font-sans` for Hind Guntur in Tailwind classes.
@@ -307,7 +320,7 @@ JetBrains Mono is loaded with `next/font/google` and Hind Guntur with `next/font
 ## Design rules
 
 **Copy**
-- Sentence case everywhere. No uppercase labels and no letter-spaced captions. The FORGE wordmark is the only uppercase text.
+- Sentence case everywhere. No uppercase labels and no letter-spaced captions.
 - No "Step 01" counters, taglines, marketing lines, decorative grids or gradients.
 - Plain language a student understands. No em dashes in UI copy. No trailing full stops in titles.
 - No emoji or unicode symbols as icons. Use `<Icon>` (inline SVG, `aria-hidden`) next to visible text, or give the control an `aria-label`.
@@ -411,7 +424,7 @@ Run through this list locally with `npm run dev`, and again on the deployed alia
 - [ ] **Reusing a used link**: open the same activation link again. It is rejected with a clear message.
 - [ ] **Forgot and reset**: request a reset on `/forgot-password`. Open the link from `npm run dev:links`, set a new password, and sign in with it. The old password no longer works.
 - [ ] **Staying signed in**: refresh `/dashboard`, and you are still signed in.
-- [ ] **Sign out** returns you to the cover page (`/`), and `/dashboard` then redirects to `/login`.
+- [ ] **Sign out** returns you to the sign-in page at `/`, and `/dashboard` then redirects to `/login`.
 
 ---
 

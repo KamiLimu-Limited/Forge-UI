@@ -19,7 +19,7 @@
   /* Teal: KamiLimu signature colour. All interactive elements. */
   --color-teal-100: #e0f7f9;
   --color-teal-300: #4dd0da;
-  --color-teal-500: #00b4c2; /* Brand primary */
+  --color-teal-500: #00aebb; /* Brand primary, from the logo */
   --color-teal-700: #007f8a;
   --color-teal-900: #003d42;
 
@@ -37,7 +37,9 @@
      --------------------------------------------------------------------------- */
 
   --color-auburn: #ac3931; /* Danger, at-risk, error */
-  --color-gamboge: #eaa000; /* Warning, amber graduation status */
+  /* Brand amber, from the logo's triangle. Under 2:1 on white or ivory, so never text on a
+     light surface: use it as a fill, dot, bar or border, or under black text. */
+  --color-gamboge: #ffad01; /* Warning, amber graduation status */
   --color-calPoly: #214e34; /* Success, on-track graduation status */
   --color-indigo: #1b4864; /* Info, secondary actions */
 
@@ -124,7 +126,7 @@
   --color-text-secondary: #444444;
   --color-text-muted: #777777;
   --color-text-inverse: var(--color-white);
-  /* Black on teal is about 8:1. White on teal is about 2.5:1 and fails WCAG AA. */
+  /* Black on teal is about 7.5:1. White on teal is about 2.7:1 and fails WCAG AA. */
   --color-text-on-primary: var(--color-black);
 
   /* ---------------------------------------------------------------------------

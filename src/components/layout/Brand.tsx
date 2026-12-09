@@ -6,11 +6,11 @@ interface BrandProps {
   href?: string
 }
 
-// The KamiLimu wordmark at shell size (about 26px tall), linking home
+// The full logo at shell size, linking home. The phone header is narrower than the sidebar.
 export function Brand({ href = '/dashboard' }: BrandProps) {
   return (
     <Link href={href} aria-label="KamiLimu home" className="inline-flex min-h-control items-center">
-      <KamiLimuLogo className="w-36 md:w-40" />
+      <KamiLimuLogo className="w-36 md:w-44" />
     </Link>
   )
 }

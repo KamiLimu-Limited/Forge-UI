@@ -305,7 +305,9 @@
   }
 }
 
-:root[data-theme='dark'] {
+/* Any element can opt in, so a story can show dark mode beside light mode */
+:root[data-theme='dark'],
+[data-theme='dark'] {
   color-scheme: dark;
   /* Surfaces */
   --color-background: var(--color-black);

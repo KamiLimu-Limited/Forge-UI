@@ -1,45 +1,45 @@
 import Image from 'next/image'
 
 interface KamiLimuLogoProps {
+  // Sets the width; the height follows the logo's proportions
   className?: string
-  // "light" always uses the ivory lettering, for dark surfaces such as the graduation sequence
+  // "light" always uses the white logo, for dark surfaces such as the graduation sequence
   tone?: 'auto' | 'light'
+  priority?: boolean
 }
 
-// The full KamiLimu wordmark. The dark mode file swaps the black lettering
-// for ivory so it stays readable on dark surfaces.
-export function KamiLimuLogo({ className = 'w-48 md:w-56', tone = 'auto' }: KamiLimuLogoProps) {
-  if (tone === 'light') {
-    return (
-      <div className={className}>
-        <Image
-          src="/logos/kamilimu-wordmark-dark.png"
-          alt="KamiLimu"
-          width={1152}
-          height={186}
-          className="h-auto w-full"
-        />
-      </div>
-    )
-  }
+// The full logo: the KL mark beside "KamiLimu" over "Limited". The black lettering would vanish
+// on dark surfaces, so dark mode swaps in the white file. SVGs skip the image optimizer
+// (unoptimized) so next.config never needs dangerouslyAllowSVG.
+export function KamiLimuLogo({
+  className = 'w-44 md:w-48',
+  tone = 'auto',
+  priority = false,
+}: KamiLimuLogoProps) {
+  const white = (
+    <Image
+      src="/logos/kamilimu-logo-white.svg"
+      alt="KamiLimu"
+      width={241}
+      height={57}
+      unoptimized
+      priority={priority}
+      className={tone === 'light' ? 'h-auto w-full' : 'hidden h-auto w-full dark:block'}
+    />
+  )
+  if (tone === 'light') return <div className={className}>{white}</div>
   return (
     <div className={className}>
       <Image
-        src="/logos/kamilimu-wordmark.png"
+        src="/logos/kamilimu-logo.svg"
         alt="KamiLimu"
-        width={1152}
-        height={186}
-        priority
+        width={501}
+        height={117}
+        unoptimized
+        priority={priority}
         className="h-auto w-full dark:hidden"
       />
-      <Image
-        src="/logos/kamilimu-wordmark-dark.png"
-        alt="KamiLimu"
-        width={1152}
-        height={186}
-        priority
-        className="hidden h-auto w-full dark:block"
-      />
+      {white}
     </div>
   )
 }

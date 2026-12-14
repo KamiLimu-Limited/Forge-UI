@@ -1,7 +1,11 @@
 {
   "compilerOptions": {
     "target": "ES2020",
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "lib": [
+      "ES2020",
+      "DOM",
+      "DOM.Iterable"
+    ],
     "module": "ESNext",
     "moduleResolution": "bundler",
     "allowJs": false,
@@ -11,6 +15,7 @@
     "esModuleInterop": true,
     "incremental": true,
     "noEmit": true,
+    "allowImportingTsExtensions": true,
     "jsx": "preserve",
     "strict": true,
     "noUnusedLocals": true,
@@ -18,19 +23,28 @@
     "noFallthroughCasesInSwitch": true,
     "baseUrl": ".",
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": [
+        "./src/*"
+      ]
     },
-    "plugins": [{ "name": "next" }]
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
   },
   "include": [
-    "next-env.d.ts",
-    "src",
+    ".next/types/**/*.ts",
     ".storybook/*.ts",
     ".storybook/*.tsx",
-    ".next/types/**/*.ts",
+    "next-env.d.ts",
     "next.config.ts",
     "scripts/*.ts",
-    "tailwind.config.ts"
+    "src",
+    "tailwind.config.ts",
+    ".next-headercheck/types/**/*.ts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules"
+  ]
 }

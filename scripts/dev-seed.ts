@@ -14,12 +14,7 @@
 // isn't on localhost. Nothing in the app or the build depends on it.
 // =============================================================================
 
-import { existsSync, readFileSync } from 'node:fs'
-
-interface Page<T> {
-  items: T[]
-  total_pages: number
-}
+import { type ApiClient, isoDate, seedEmail, signInAsLocalAdmin, fail } from './seed-api.ts'
 
 interface Cohort {
   id: string
@@ -45,55 +40,7 @@ const COHORT_NAME = 'Local seed cohort'
 const ICT_TRACKS = ['Cloud Engineering', 'Software Engineering', 'Data Science', 'Cybersecurity']
 const DAY_MS = 24 * 60 * 60 * 1000
 
-function readEnvFile(): Record<string, string> {
-  if (!existsSync('.env.local')) return {}
-  const values: Record<string, string> = {}
-  for (const line of readFileSync('.env.local', 'utf8').split(/\r?\n/)) {
-    const match = /^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/.exec(line)
-    if (match) values[match[1]] = match[2].replace(/^["']|["']$/g, '')
-  }
-  return values
-}
-
-const env = { ...readEnvFile(), ...process.env }
-const baseUrl = (env.NEXT_PUBLIC_API_BASE_URL ?? 'http://localhost:8000').replace(/\/+$/, '')
-const adminEmail = env.FORGE_ADMIN_EMAIL ?? ''
-const adminPassword = env.FORGE_ADMIN_PASSWORD ?? ''
-
-function fail(message: string): never {
-  console.error(message)
-  process.exit(1)
-}
-
-let token = ''
-
-async function call<T>(method: string, path: string, body?: unknown): Promise<T> {
-  const res = await fetch(`${baseUrl}/api/v1${path}`, {
-    method,
-    headers: {
-      'Content-Type': 'application/json',
-      ...(token ? { Authorization: `Bearer ${token}` } : {}),
-    },
-    body: body === undefined ? undefined : JSON.stringify(body),
-  })
-  const text = await res.text()
-  if (!res.ok) throw new Error(`${method} ${path} failed (${res.status}): ${text}`)
-  return (text ? JSON.parse(text) : undefined) as T
-}
-
-async function all<T>(path: string): Promise<T[]> {
-  const join = path.includes('?') ? '&' : '?'
-  const first = await call<Page<T>>('GET', `${path}${join}page=1&page_size=100`)
-  const items = [...first.items]
-  for (let page = 2; page <= first.total_pages; page++) {
-    items.push(...(await call<Page<T>>('GET', `${path}${join}page=${page}&page_size=100`)).items)
-  }
-  return items
-}
-
-function isoDate(d: Date): string {
-  return d.toISOString().slice(0, 10)
-}
+let api: ApiClient
 
 // Eight four-week months, the third of which contains today
 function monthBoundaries(): { month: number; name: null; start: string; end: string }[] {
@@ -113,14 +60,14 @@ function at(days: number, hour: number, minute = 0): string {
 }
 
 async function ensureCohort(): Promise<Cohort> {
-  const existing = (await all<Cohort>(`/cohorts?search=${encodeURIComponent(COHORT_NAME)}`)).find(
-    (c) => c.name === COHORT_NAME
-  )
+  const existing = (
+    await api.all<Cohort>(`/cohorts?search=${encodeURIComponent(COHORT_NAME)}`)
+  ).find((c) => c.name === COHORT_NAME)
   if (existing) {
     const needsTracks = ICT_TRACKS.some((t) => !(existing.ict_tracks_offered ?? []).includes(t))
     if (existing.status !== 'active' || needsTracks) {
       const tracks = Array.from(new Set([...(existing.ict_tracks_offered ?? []), ...ICT_TRACKS]))
-      await call('PATCH', `/cohorts/${existing.id}`, {
+      await api.call('PATCH', `/cohorts/${existing.id}`, {
         status: 'active',
         ict_tracks_offered: tracks,
       })
@@ -131,7 +78,7 @@ async function ensureCohort(): Promise<Cohort> {
     return existing
   }
   const months = monthBoundaries()
-  const cohort = await call<Cohort>('POST', '/cohorts', {
+  const cohort = await api.call<Cohort>('POST', '/cohorts', {
     name: COHORT_NAME,
     programme_type: 'undergraduate',
     start_date: months[0].start,
@@ -147,7 +94,7 @@ async function ensureCohort(): Promise<Cohort> {
 
 async function ensureSessions(cohortId: string): Promise<void> {
   const existing = new Set(
-    (await all<Session>(`/sessions?cohort_id=${cohortId}`)).map((s) => s.title)
+    (await api.all<Session>(`/sessions?cohort_id=${cohortId}`)).map((s) => s.title)
   )
   const sessions = [
     {
@@ -208,7 +155,7 @@ async function ensureSessions(cohortId: string): Promise<void> {
       console.log(`  session: "${session.title}" already exists`)
       continue
     }
-    await call('POST', '/sessions', {
+    await api.call('POST', '/sessions', {
       mode: 'virtual',
       points: 10,
       ...session,
@@ -219,7 +166,6 @@ async function ensureSessions(cohortId: string): Promise<void> {
 }
 
 async function ensureInvitations(cohortId: string): Promise<void> {
-  const [local, domain] = adminEmail.split('@')
   const people = [
     { alias: 'seed-mentee1', first_name: 'Seed', last_name: 'Mentee One', roles: ['mentee'] },
     { alias: 'seed-mentee2', first_name: 'Seed', last_name: 'Mentee Two', roles: ['mentee'] },
@@ -238,18 +184,18 @@ async function ensureInvitations(cohortId: string): Promise<void> {
     },
   ]
   const invited = new Set(
-    (await all<Invitation>('/admin/invitations?pending_only=false')).map((i) =>
+    (await api.all<Invitation>('/admin/invitations?pending_only=false')).map((i) =>
       i.email.toLowerCase()
     )
   )
   for (const person of people) {
-    const email = `${local.split('+')[0]}+${person.alias}@${domain}`.toLowerCase()
-    const users = await all<User>(`/admin/users?search=${encodeURIComponent(email)}`)
+    const email = seedEmail(person.alias)
+    const users = await api.all<User>(`/admin/users?search=${encodeURIComponent(email)}`)
     if (invited.has(email) || users.some((u) => u.email.toLowerCase() === email)) {
       console.log(`  invitation: ${email} already exists`)
       continue
     }
-    await call('POST', '/auth/invite', {
+    await api.call('POST', '/auth/invite', {
       email,
       first_name: person.first_name,
       last_name: person.last_name,
@@ -261,21 +207,7 @@ async function ensureInvitations(cohortId: string): Promise<void> {
 }
 
 async function main(): Promise<void> {
-  if (!adminEmail || !adminPassword) {
-    fail(
-      'Add FORGE_ADMIN_EMAIL and FORGE_ADMIN_PASSWORD to .env.local (never commit them), then run this again.'
-    )
-  }
-  if (!/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(baseUrl)) {
-    fail(`Refusing to seed ${baseUrl}. This script only runs against a local API.`)
-  }
-
-  console.log(`Seeding ${baseUrl} as ${adminEmail}`)
-  const tokens = await call<{ access_token: string }>('POST', '/auth/login', {
-    email: adminEmail,
-    password: adminPassword,
-  })
-  token = tokens.access_token
+  api = await signInAsLocalAdmin()
 
   const cohort = await ensureCohort()
   await ensureSessions(cohort.id)

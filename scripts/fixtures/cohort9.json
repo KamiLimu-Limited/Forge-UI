@@ -1,0 +1,1968 @@
+{
+  "source": "Cohort 9 (2025) mentee dashboard, anonymised",
+  "timezone": "+03:00",
+  "ict_track": "Cloud Engineering",
+  "sessions": [
+    {
+      "title": "Onboarding",
+      "description": "Welcome and introduce new mentees to KamiLimu's model. Mentees sign agreement forms that collects bio-data, and also fill pre-skill survey.",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 1,
+      "date": "2025-03-20",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5
+      }
+    },
+    {
+      "title": "Launch, Soul in the Game 1",
+      "description": "Cohort 9's first mentorship event",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 1,
+      "date": "2025-03-22",
+      "start": "09:00",
+      "duration_minutes": 240,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person at iHUB",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "How to learn 1",
+      "description": "Effective learning principles for success at KamiLimu and beyond. Bonus session on graduation preparation and awards.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 1,
+      "date": "2025-03-27",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 4,
+        "understanding_score": 5,
+        "academic_application_score": 5,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Resume & Cover Letter Writing I",
+      "description": "Impactful practices in resume and cover letter writing, with past examples and samples",
+      "pillar": "Professional Development",
+      "kami_limu_month": 1,
+      "date": "2025-03-29",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 5,
+        "feedback": "Very Insightful especially the do's and dont's which are not usually talked about like qualifying and quantifying."
+      }
+    },
+    {
+      "title": "How to learn II",
+      "description": "Effective learning practises for success at KamiLimu and beyond - application and case studies",
+      "pillar": "Personal Development",
+      "kami_limu_month": 1,
+      "date": "2025-04-03",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 5,
+        "career_application_score": 5
+      }
+    },
+    {
+      "title": "Introduction to Innovation",
+      "description": "Principles of good innovation in theory and real life",
+      "pillar": "Innovation",
+      "kami_limu_month": 1,
+      "date": "2025-04-10",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 5,
+        "feedback": "Very impactful session especially cleary defining what innovation is."
+      }
+    },
+    {
+      "title": "Storytelling Principles I",
+      "description": "Impactful storytelling in public speaking and scholarship essays",
+      "pillar": "Personal Development",
+      "kami_limu_month": 1,
+      "date": "2025-04-12",
+      "start": "08:30",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 5,
+        "career_application_score": 5
+      }
+    },
+    {
+      "title": "Introduction to Version Control 1",
+      "description": "Version Control, CLI, Git",
+      "pillar": "ICT",
+      "kami_limu_month": 1,
+      "date": "2025-04-12",
+      "start": "11:00",
+      "duration_minutes": 150,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 4,
+        "understanding_score": 4
+      }
+    },
+    {
+      "title": "Cover & Reference Letters",
+      "description": "Showcasing model CVs. Learners share their revised CVs. Critiquing of Cover Letters. Principles and examples of good references.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 2,
+      "date": "2025-04-17",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5
+      }
+    },
+    {
+      "title": "Introduction to Version Control 2",
+      "description": "Git and GitHub",
+      "pillar": "ICT",
+      "kami_limu_month": 2,
+      "date": "2025-04-24",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Introduction to ICT Careers",
+      "description": "Intrduction for careers in Software engineering, Data Science, Cybersecurity, and Cloud & Infrastructure",
+      "pillar": "Personal Development",
+      "kami_limu_month": 2,
+      "date": "2025-04-26",
+      "start": "09:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Storytelling Principles II",
+      "description": "Impactful writing for public speaking",
+      "pillar": "Professional Development",
+      "kami_limu_month": 2,
+      "date": "2025-04-26",
+      "start": "11:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Peer Mentorship 1 - Meet and Greet",
+      "description": "1st peer mentorship task - teams get to know each other, play within the team, discuss expectations, what mentees have learned in month 1",
+      "pillar": "Personal Development",
+      "kami_limu_month": 2,
+      "date": "2025-04-26",
+      "start": "14:00",
+      "duration_minutes": 60,
+      "category": "peer_mentorship",
+      "session_type": "peer_mentorship",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Reflection session 1",
+      "description": "Mentees share what they have learned up to date",
+      "pillar": "Personal Development",
+      "kami_limu_month": 2,
+      "date": "2025-04-26",
+      "start": "15:00",
+      "duration_minutes": 60,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Introduction to ICT mentors and ICT track 1",
+      "description": "Overview of ICT and Innovation tracks. Mentees meet the mentors in selected tracks. Introduction lesson covering theories of the ICT track and setting up systems/software.",
+      "pillar": "ICT",
+      "kami_limu_month": 2,
+      "date": "2025-04-30",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Peer Mentorship 2, ends 23rd May",
+      "description": "Lessons from month 2",
+      "pillar": "Personal Development",
+      "kami_limu_month": 2,
+      "date": "2025-05-05",
+      "start": "08:00",
+      "duration_minutes": 60,
+      "category": "peer_mentorship",
+      "session_type": "peer_mentorship",
+      "mode": "virtual",
+      "points": 10,
+      "attendance_deadline": "2025-05-23",
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 3,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "ICT track 1a - brainstorm with peer mentors",
+      "description": "ICT peer mentors have a session with their track mentees to finalize setting up all tools for their learning, and peer mentors can share their experience and previous projects to showcase how the skills in the track can come together to build a project, and also to prepare a portfolio.",
+      "pillar": "ICT",
+      "kami_limu_month": 2,
+      "date": "2025-05-08",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 3,
+        "career_application_score": 3
+      }
+    },
+    {
+      "title": "Academic Excellence Principles",
+      "description": "Practises for excelling in academia, and application of KamiLimu lessons in tertiary education",
+      "pillar": "Scholarship",
+      "kami_limu_month": 2,
+      "date": "2025-05-10",
+      "start": "08:30",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4,
+        "feedback": "The session was really great. I enjoyed hearing the facilitator's own story of studying abroad and feeling like an impostor. It could be even better with KamiLimu alumni who did postgraduate studies abroad sharing their views."
+      }
+    },
+    {
+      "title": "Introduction to Version Control 3",
+      "description": "Application of GitHub. Collaboration and Contributing to Open Source.",
+      "pillar": "ICT",
+      "kami_limu_month": 2,
+      "date": "2025-05-10",
+      "start": "11:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 4
+      }
+    },
+    {
+      "title": "General Interview Preparation 1",
+      "description": "Deep dive into feedback from selection interviews",
+      "pillar": "Professional Development",
+      "kami_limu_month": 2,
+      "date": "2025-05-15",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "ICT Training 2",
+      "description": "Practical introduction to ICT principles per track, separate virtual sessions",
+      "pillar": "ICT",
+      "kami_limu_month": 3,
+      "date": "2025-05-22",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "ICT Training 3",
+      "description": "Foundational practical concepts in each ICT track, separate virtual sessions.",
+      "pillar": "ICT",
+      "kami_limu_month": 3,
+      "date": "2025-05-31",
+      "start": "09:00",
+      "duration_minutes": 180,
+      "category": "saturday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Peer Mentorship 3, ends 20th June",
+      "description": "Short peer mentorship tasks that builds on the first one by: teams complete the adventure game from task 1 if they did not, teams refine their creative presentations from task 1 and share (we will showcase some in our next physical meeting), and teams reflect on specifically the ICT tracks and what they are learning anew or as refreshed skills - also any challenges or lessons from the same.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 3,
+      "date": "2025-06-03",
+      "start": "08:00",
+      "duration_minutes": 60,
+      "category": "peer_mentorship",
+      "session_type": "peer_mentorship",
+      "mode": "virtual",
+      "points": 10,
+      "attendance_deadline": "2025-06-20",
+      "my_attendance": {
+        "status": "not_attended"
+      }
+    },
+    {
+      "title": "ICT Training 4",
+      "description": "Intermediate practical concepts in each ICT track",
+      "pillar": "ICT",
+      "kami_limu_month": 3,
+      "date": "2025-06-05",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "General Interview Preparation 2",
+      "description": "Practise and principles of good interview preparation in real life.",
+      "pillar": "Professional Development",
+      "kami_limu_month": 3,
+      "date": "2025-06-07",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 5,
+        "academic_application_score": 4,
+        "career_application_score": 5
+      }
+    },
+    {
+      "title": "Introduction to human-centered problem identification",
+      "description": "Theory and principles of identifying good innovation problems",
+      "pillar": "Innovation",
+      "kami_limu_month": 3,
+      "date": "2025-06-07",
+      "start": "11:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "General Meeting 1",
+      "description": "Play & Catch Up. Impact and Lessons so far. Handling competition and feedback. Cohort 9 Competition timeline.",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 3,
+      "date": "2025-06-12",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 5,
+        "academic_application_score": 5,
+        "career_application_score": 5,
+        "feedback": "The session was amazing, I had alot of fun especially the games annd my team winning the scavenger hunt"
+      }
+    },
+    {
+      "title": "Soul in the Game 2, Special Magazine Edition",
+      "description": "Launch of KamiLimu Magazine",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 3,
+      "date": "2025-06-19",
+      "start": "16:00",
+      "duration_minutes": 240,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 5,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Storytelling Principles III",
+      "description": "Recap of Storytelling Principles I and II. Storytelling principles applied to writing a full speech",
+      "pillar": "Personal Development",
+      "kami_limu_month": 3,
+      "date": "2025-06-21",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "ICT Training 5",
+      "description": "Intermediate concepts.",
+      "pillar": "ICT",
+      "kami_limu_month": 3,
+      "date": "2025-06-21",
+      "start": "11:30",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 3,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Scholarship Writing 1",
+      "description": "Principles of scholarships in successful applications",
+      "pillar": "Scholarship",
+      "kami_limu_month": 4,
+      "date": "2025-06-26",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Responsible Computing I",
+      "description": "Principles of responsible computing for innovation.",
+      "pillar": "Innovation",
+      "kami_limu_month": 4,
+      "date": "2025-06-28",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 5,
+        "academic_application_score": 5,
+        "career_application_score": 5
+      }
+    },
+    {
+      "title": "Public Speaking Delivery Skills 1",
+      "description": "Public speaking training on delivery of speech - Speech Mastery & Vocal Variety.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 4,
+      "date": "2025-06-28",
+      "start": "11:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 5,
+        "academic_application_score": 5,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Reflection session 2, Compliment wall",
+      "description": "Sharing general experience at KamiLimu so far in a compliment-wall type exercise",
+      "pillar": "Personal Development",
+      "kami_limu_month": 4,
+      "date": "2025-06-28",
+      "start": "14:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 3,
+        "career_application_score": 2
+      }
+    },
+    {
+      "title": "Public Speaking Competition Round 1 Speech Submission. Due July 21st 11.59 pm.",
+      "description": "Round one that requires submission of speeches given a topic. Deadline 21st July",
+      "pillar": "Personal Development",
+      "kami_limu_month": 4,
+      "date": "2025-06-30",
+      "start": "13:00",
+      "duration_minutes": 60,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 3,
+        "career_application_score": 3,
+        "feedback": "It is a moment of self reflection and getting to understand myself better and make me me. I struggked from writers block but eventually everything came through well"
+      }
+    },
+    {
+      "title": "ICT Training 6 and Intro to company case study",
+      "description": "Advanced practical concepts in each ICT track. Introducing company case study.",
+      "pillar": "ICT",
+      "kami_limu_month": 4,
+      "date": "2025-07-03",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 3,
+        "academic_application_score": 3,
+        "career_application_score": 3,
+        "feedback": "Session was very informative especially on getting to hear things I am familiar with. I would really like the sessions to start and end on time."
+      }
+    },
+    {
+      "title": "Scholarship Writing 2",
+      "description": "Principles of scholarships in successful applications",
+      "pillar": "Scholarship",
+      "kami_limu_month": 4,
+      "date": "2025-07-10",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4,
+        "feedback": "The POV's of how average and good essays look like"
+      }
+    },
+    {
+      "title": "Academic Excellence in Practice",
+      "description": "Practical application of academic excellence in learning tech at Kenyan universities",
+      "pillar": "Scholarship",
+      "kami_limu_month": 4,
+      "date": "2025-07-12",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Group discussion and reflection on academic excellence",
+      "description": "Mentees can use this time to: a) Reflect on and write about what they may need to improve in their academic journey (from discussions in the last session) b) Get into groups in breakout rooms to discuss any topic of their choice that would improve their excellence at KamiLimu and beyond c) Ask general questions that the programme lead can address",
+      "pillar": "Personal Development",
+      "kami_limu_month": 4,
+      "date": "2025-07-12",
+      "start": "11:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Peer Mentorship 4, ends 10th August",
+      "description": "Include support in public speaking and scholarship competitions prep. Mentees rate their current skill level on their dashboard.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 4,
+      "date": "2025-07-14",
+      "start": "08:00",
+      "duration_minutes": 60,
+      "category": "peer_mentorship",
+      "session_type": "peer_mentorship",
+      "mode": "virtual",
+      "points": 10,
+      "attendance_deadline": "2025-08-10",
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Scholarship Writing 3",
+      "description": "Real-life application of scholarship principles. 3 past scholars share their experience of winning Rhodes, Erasmus Mundus and Mandela Rhodes awards.",
+      "pillar": "Scholarship",
+      "kami_limu_month": 4,
+      "date": "2025-07-17",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Scholarship competition round 1 Essay submission. Deadline - 10th August",
+      "description": "All mentees write essays in the first round of scholarship competition. Deadline 10th August.",
+      "pillar": "Scholarship",
+      "kami_limu_month": 5,
+      "date": "2025-07-23",
+      "start": "13:00",
+      "duration_minutes": 60,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 3,
+        "academic_application_score": 3,
+        "career_application_score": 3
+      }
+    },
+    {
+      "title": "Problem identification Part I",
+      "description": "Overview of Innovation and Innovation Teams, Guidance to effectively ideate a problem and use of research, Breakout rooms to begin ideating.",
+      "pillar": "Innovation",
+      "kami_limu_month": 5,
+      "date": "2025-07-24",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Public Speaking Delivery Skills 2",
+      "description": "Stage Presences, Body Language, Props",
+      "pillar": "Personal Development",
+      "kami_limu_month": 5,
+      "date": "2025-07-26",
+      "start": "09:00",
+      "duration_minutes": 80,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Problem Identification Part II",
+      "description": "Teams drawn from ICT tracks work together work on curating their problem statements plus further guidance on the use of research to support problem ideas",
+      "pillar": "Innovation",
+      "kami_limu_month": 5,
+      "date": "2025-07-26",
+      "start": "11:00",
+      "duration_minutes": 105,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Problem refinement as per Canva presentation",
+      "description": "Teams complete their problem ideation and statements by August 3rd and submit to Canva",
+      "pillar": "Innovation",
+      "kami_limu_month": 5,
+      "date": "2025-07-26",
+      "start": "09:00",
+      "duration_minutes": 60,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4
+      }
+    },
+    {
+      "title": "ICT Training 7",
+      "description": "Advanced practical concepts in each ICT track. Continue working on case study.",
+      "pillar": "ICT",
+      "kami_limu_month": 5,
+      "date": "2025-07-31",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Guest talk: building technology for impact",
+      "description": "A guest speaker shares their journey building and scaling a technology company, with lessons on innovation.",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 5,
+      "date": "2025-08-05",
+      "start": "17:00",
+      "duration_minutes": 60,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 5,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Public Speaking Competition Start of Round 2 Video Submission. DL Aug 25th 11.59 pm",
+      "description": "All mentees are given a speech that they will need to deliver while video recording themselves. Guidelines to video recording will be given. Deadline 25th August 11.59 pm.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 5,
+      "date": "2025-08-07",
+      "start": "10:00",
+      "duration_minutes": 60,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Feedback on Problem Statements. Responsible Computing in Problem Ideation. Innovation Documentation",
+      "description": "Feedback on Problem Statements. Implementing Responsible Computing to problem ideation. Writing Innovation Document.",
+      "pillar": "Innovation",
+      "kami_limu_month": 5,
+      "date": "2025-08-07",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5
+      }
+    },
+    {
+      "title": "Public Speaking Delivery Skills 3 and Virtual Delivery",
+      "description": "Delivery and Critiquing Speeches. Tying it all together with examplar speech. How to give a speech virtually.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 5,
+      "date": "2025-08-09",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5
+      }
+    },
+    {
+      "title": "Human-centered solutions, principles and practise",
+      "description": "Principles and Theory of good innovation solutions. How to map problems to solutions.",
+      "pillar": "Innovation",
+      "kami_limu_month": 5,
+      "date": "2025-08-09",
+      "start": "11:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5
+      }
+    },
+    {
+      "title": "General Meeting 2",
+      "description": "Catch up. Play. Progress so far and journey ahead.",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 6,
+      "date": "2025-08-21",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "not_attended"
+      }
+    },
+    {
+      "title": "Scholarship competition round 2 MCQ Quiz",
+      "description": "Auto-graded test of scholarship principles and practise. Results from round 1 plus round 2 sent by EOD 22nd. Scholarship semifinalists announced on 23rd.",
+      "pillar": "Scholarship",
+      "kami_limu_month": 6,
+      "date": "2025-08-22",
+      "start": "06:00",
+      "duration_minutes": 600,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 4
+      }
+    },
+    {
+      "title": "Refinement of problem statement",
+      "description": "Teams discuss and implement final feedback on problem statements",
+      "pillar": "Innovation",
+      "kami_limu_month": 6,
+      "date": "2025-08-23",
+      "start": "09:00",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Solution Ideation 1: Team Application",
+      "description": "Teams start to brainstorm the top 3 possible solutions they would address the problems they presented and got approved",
+      "pillar": "Professional Development",
+      "kami_limu_month": 6,
+      "date": "2025-08-23",
+      "start": "11:15",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Introduction to Responsible Relationship Building",
+      "description": "Best practises on building and maintaining sound relationships",
+      "pillar": "Personal Development",
+      "kami_limu_month": 6,
+      "date": "2025-08-23",
+      "start": "13:45",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Peer Mentorship 5, ends 22nd Sept",
+      "description": "Lessons from month 5-6, include support in professional development competition, and scholarship presentations",
+      "pillar": "Personal Development",
+      "kami_limu_month": 6,
+      "date": "2025-08-25",
+      "start": "08:00",
+      "duration_minutes": 60,
+      "category": "peer_mentorship",
+      "session_type": "peer_mentorship",
+      "mode": "virtual",
+      "points": 10,
+      "attendance_deadline": "2025-09-22",
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Innovation Document, Problem Presentation, Solution Ideation",
+      "description": "We will cover the use of innovation documentation, go over preparation for problem presentation on Sep 6th, and then teams will go to breakout rooms to continue with solution ideation",
+      "pillar": "Innovation",
+      "kami_limu_month": 6,
+      "date": "2025-08-28",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5
+      }
+    },
+    {
+      "title": "Presentation and Pitching Skills",
+      "description": "How to prepare presentation generally, using Canva, and for pitching innovations.",
+      "pillar": "Innovation",
+      "kami_limu_month": 6,
+      "date": "2025-08-30",
+      "start": "09:00",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 5,
+        "academic_application_score": 5,
+        "career_application_score": 5
+      }
+    },
+    {
+      "title": "ICT Training 8",
+      "description": "Advanced skills. Applying ICT skills to innovation solutions.",
+      "pillar": "ICT",
+      "kami_limu_month": 6,
+      "date": "2025-08-30",
+      "start": "11:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 4,
+        "usefulness_rating": 4,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Innovation competition round 1 : Problem Presentation",
+      "description": "Internally moderated competition where teams present their problem idea and statements.",
+      "pillar": "Innovation",
+      "kami_limu_month": 6,
+      "date": "2025-09-04",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 5
+      }
+    },
+    {
+      "title": "ICT Training Special - Presentations of case study solutions to partner companies to be done by 31st October",
+      "description": "Teams present case study solutions to partner company staff",
+      "pillar": "ICT",
+      "kami_limu_month": 6,
+      "date": "2025-09-08",
+      "start": "09:00",
+      "duration_minutes": 60,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 5,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Professional Development Competition Round 1 - Resume and cover letter submission for Mock Jobs",
+      "description": "Round that requires Resume and Cover Letter Review. Deadline midnight 21st September.",
+      "pillar": "Professional Development",
+      "kami_limu_month": 6,
+      "date": "2025-09-12",
+      "start": "13:00",
+      "duration_minutes": 60,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Closed Door - Scholarship semifinals competition rehearsals - Wednesday and Thursday",
+      "description": "Semifinalists only rehearse for presenttions",
+      "pillar": "Scholarship",
+      "kami_limu_month": 6,
+      "date": "2025-09-10",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 5,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Technical Interview Preparation",
+      "description": "Recap of general interview prep and Preparing for technical interviews and real-world examples",
+      "pillar": "Professional Development",
+      "kami_limu_month": 6,
+      "date": "2025-09-11",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Scholarship semifinals competition",
+      "description": "Semifinalists present scholarship competition based on a question. Finalists announced later in the day.",
+      "pillar": "Scholarship",
+      "kami_limu_month": 6,
+      "date": "2025-09-13",
+      "start": "09:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Responsible Leadership principles",
+      "description": "Principles of responsible leadership",
+      "pillar": "Personal Development",
+      "kami_limu_month": 6,
+      "date": "2025-09-13",
+      "start": "11:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Reflection session 3 + Girls & Lads sessions (2.00 - 3.30 pm)",
+      "description": "Sharing of experiences so far. Girls & Lads session. Announcement of scholarship finalists (3.30 - 4.15 pm).",
+      "pillar": "Personal Development",
+      "kami_limu_month": 6,
+      "date": "2025-09-13",
+      "start": "14:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Public Speaking Competition Semifinals rehearsals",
+      "description": "Rehearsals for semifinals",
+      "pillar": "Personal Development",
+      "kami_limu_month": 7,
+      "date": "2025-09-18",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 5,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "ICT Training 9",
+      "description": "Advanced skills. Applying ICT skills to innovation solutions.",
+      "pillar": "ICT",
+      "kami_limu_month": 7,
+      "date": "2025-09-18",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Public Speaking Competition Semifinals",
+      "description": "12 Semifinalists present their first revised speech, followed by an impromptu speech.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 7,
+      "date": "2025-09-20",
+      "start": "09:00",
+      "duration_minutes": 180,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Soul in the Game 2",
+      "description": "Hosted by a KamiLimu alumnus",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 7,
+      "date": "2025-09-20",
+      "start": "12:00",
+      "duration_minutes": 75,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 5,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Innovation competition round 2 : Solution Presentation",
+      "description": "Teams present their solution ideas in an internal competition",
+      "pillar": "Innovation",
+      "kami_limu_month": 7,
+      "date": "2025-09-25",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "ICT Training 10",
+      "description": "Final session. Recap. Application. Real World. Building expertise going forward.",
+      "pillar": "ICT",
+      "kami_limu_month": 7,
+      "date": "2025-10-02",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5,
+        "usefulness_rating": 5,
+        "understanding_score": 4,
+        "academic_application_score": 4,
+        "career_application_score": 4
+      }
+    },
+    {
+      "title": "Peer Mentorship 6, ends Oct 24th",
+      "description": "Meet and Greet Exchange Program, Peer Mentors complete professional dev 2 evaluation sheet",
+      "pillar": "Personal Development",
+      "kami_limu_month": 7,
+      "date": "2025-10-07",
+      "start": "08:00",
+      "duration_minutes": 60,
+      "category": "peer_mentorship",
+      "session_type": "peer_mentorship",
+      "mode": "virtual",
+      "points": 10,
+      "attendance_deadline": "2025-10-24",
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Mazingira day Outdoor games",
+      "description": "Games and play",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 7,
+      "date": "2025-10-11",
+      "start": "10:00",
+      "duration_minutes": 480,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended",
+        "quality_rating": 5
+      }
+    },
+    {
+      "title": "ICT Training 11 - ICT Peer Mentors Session",
+      "description": "Session for peer mentors with any technical issues for the innovation project plus check their presentation slides for round 3 pitching.",
+      "pillar": "ICT",
+      "kami_limu_month": 7,
+      "date": "2025-10-14",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "ict",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Professional Development Competition Round 2 (1-1 and ICT peer mentor evaluation)",
+      "description": "Peer mentors evaluated the mentees based on the ICT and professional development skills. Deadline midnight 17th, Oct",
+      "pillar": "Professional Development",
+      "kami_limu_month": 7,
+      "date": "2025-10-14",
+      "start": "09:00",
+      "duration_minutes": 60,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 5,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Innovation competition round 3 Pitching Rehearsals",
+      "description": "All teams rehearse their pitches",
+      "pillar": "Innovation",
+      "kami_limu_month": 7,
+      "date": "2025-10-15",
+      "start": "10:00",
+      "duration_minutes": 120,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Innovation competition round 3 Problem-Solution Idea Pitching Day",
+      "description": "All teams pitch their problem and solution ideas for 4 minutes",
+      "pillar": "Innovation",
+      "kami_limu_month": 8,
+      "date": "2025-10-18",
+      "start": "09:00",
+      "duration_minutes": 180,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Preparing for Mentees for Good",
+      "description": "A presentation on effective preparation for mentees for good, and mentees sharing how they intend to make their sessions meaningful",
+      "pillar": "Personal Development",
+      "kami_limu_month": 8,
+      "date": "2025-10-18",
+      "start": "12:15",
+      "duration_minutes": 60,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "In memoriam + magazine launch",
+      "description": "A remembrance session, and launch of Issue 2 of the magazine",
+      "pillar": "Personal Development",
+      "kami_limu_month": 8,
+      "date": "2025-10-18",
+      "start": "14:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Professional learning from Microsoft Staff",
+      "description": "A lunch time session between Cohort 9 mentees with Microsoft ADC staff",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 8,
+      "date": "2025-10-22",
+      "start": "12:30",
+      "duration_minutes": 90,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 5,
+      "my_attendance": {
+        "status": "not_attended"
+      }
+    },
+    {
+      "title": "Preparation - Mentees for Good",
+      "description": "General meeting to check preps for saturday's session and to go over session design",
+      "pillar": "Professional Development",
+      "kami_limu_month": 8,
+      "date": "2025-10-23",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "not_attended"
+      }
+    },
+    {
+      "title": "Mentees for Good",
+      "description": "Mentees teach other external students what they have learned at KamiLimu",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 8,
+      "date": "2025-10-25",
+      "start": "10:00",
+      "duration_minutes": 180,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "not_attended"
+      }
+    },
+    {
+      "title": "Peer Mentorship 7, ends 7th November",
+      "description": "Final peer mentorship task. lessons recap. expectations review plus completing dashboard expectation tab",
+      "pillar": "Personal Development",
+      "kami_limu_month": 8,
+      "date": "2025-10-27",
+      "start": "08:00",
+      "duration_minutes": 60,
+      "category": "peer_mentorship",
+      "session_type": "peer_mentorship",
+      "mode": "virtual",
+      "points": 10,
+      "attendance_deadline": "2025-11-07",
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Public Speaking competition finals rehearsals",
+      "description": "Finalists rehearsals",
+      "pillar": "Personal Development",
+      "kami_limu_month": 8,
+      "date": "2025-10-31",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "not_attended"
+      }
+    },
+    {
+      "title": "Innovation Team Checkins and Co-working",
+      "description": "Teams present their full technical solutions to judges + documentation",
+      "pillar": "Innovation",
+      "kami_limu_month": 8,
+      "date": "2025-10-30",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Public Speaking Competition Finals",
+      "description": "7 finalists deliver new speeches followed by impromptu",
+      "pillar": "Personal Development",
+      "kami_limu_month": 8,
+      "date": "2025-11-01",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Break (11 - 11.30), Public speaking feedback (11.30 - 12.00), Cohort 9 Awards and Announcements (12.00 - 12.45)",
+      "description": "Announcement of the 2025 Valedictorian and nominees for leadership award.",
+      "pillar": "Personal Development",
+      "kami_limu_month": 8,
+      "date": "2025-11-01",
+      "start": "11:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Scholarship finalists interviews",
+      "description": "5 finalists interview with committee - private event",
+      "pillar": "Scholarship",
+      "kami_limu_month": 8,
+      "date": "2025-11-01",
+      "start": "15:00",
+      "duration_minutes": 300,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "not_attended"
+      }
+    },
+    {
+      "title": "Innovation competition round 4 Technical Solution Presentation",
+      "description": "Teams present their full technical solutions to judges + documentation",
+      "pillar": "Innovation",
+      "kami_limu_month": 8,
+      "date": "2025-11-03",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Professional Development Competition Finals - Interview stage",
+      "description": "14 finalists participate in mock interviews",
+      "pillar": "Professional Development",
+      "kami_limu_month": 8,
+      "date": "2025-11-06",
+      "start": "17:00",
+      "duration_minutes": 180,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 10,
+      "my_attendance": {
+        "status": "not_attended"
+      }
+    },
+    {
+      "title": "Innovation finals rehearsals",
+      "description": "Finalists rehearsals for innovation",
+      "pillar": "Innovation",
+      "kami_limu_month": 8,
+      "date": "2025-11-07",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "thursday",
+      "session_type": "core",
+      "mode": "virtual",
+      "points": 5,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Innovation competition round 5 Finals",
+      "description": "6 teams pitch full product, with demo, in the finals.",
+      "pillar": "Innovation",
+      "kami_limu_month": 8,
+      "date": "2025-11-08",
+      "start": "09:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "General Meeting 3",
+      "description": "Cohort 9 recap. Preparing for life after KamiLimu. Peer Mentors share their experiences + advise to Cohort 9.",
+      "pillar": "Community Engagement",
+      "kami_limu_month": 8,
+      "date": "2025-11-08",
+      "start": "11:30",
+      "duration_minutes": 90,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    },
+    {
+      "title": "Final reflection, Compliment wall",
+      "description": "For all of us",
+      "pillar": "Personal Development",
+      "kami_limu_month": 8,
+      "date": "2025-11-08",
+      "start": "14:00",
+      "duration_minutes": 120,
+      "category": "saturday",
+      "session_type": "core",
+      "mode": "physical",
+      "location": "Physical/In-Person",
+      "points": 10,
+      "my_attendance": {
+        "status": "attended"
+      }
+    }
+  ],
+  "activities": [
+    {
+      "type": "academic",
+      "title": "Compiler Construction: Personal Development lessons",
+      "date": "2025-04-14",
+      "description": "I used the chunking method to revise for the Continuous Assessment Test which actually helped me understand concepts better.",
+      "details": {
+        "course_name": "Compiler Construction",
+        "kami_limu_pillar": "Personal Development"
+      }
+    },
+    {
+      "type": "event",
+      "title": "Huawei Management Training Programme",
+      "date": "2025-04-23",
+      "details": {
+        "event_role": "attendee",
+        "mode": "physical",
+        "learnings": "How Huawei has a trining program that also affers upskilling in readiness to the job market and the program also offers job opportunities that can become long term. The tracks offered are Software Engineering, Network Engineering and Telecommunications Engineering"
+      }
+    },
+    {
+      "type": "opportunity",
+      "title": "Web Developer at Morsan HR Consulting",
+      "date": "2025-03-31",
+      "description": "I used the insights learned to update my CV which I used to apply to the role",
+      "details": {
+        "organization": "Morsan HR Consulting",
+        "application_date": "2025-03-31",
+        "outcome_status": "applied"
+      }
+    },
+    {
+      "type": "consultation",
+      "title": "Consultation 1",
+      "date": "2025-04-12",
+      "details": {
+        "mentor_name": "Seed Consultant One",
+        "consultation_date": "2025-04-12",
+        "outcome": "Consultation completed with a KamiLimu consultant."
+      }
+    },
+    {
+      "type": "academic",
+      "title": "Compiler Construction: ICT lessons",
+      "date": "2025-05-12",
+      "description": "I used git and github to manage multiple versions of the compiler we had built with my group members.",
+      "details": {
+        "course_name": "Compiler Construction",
+        "kami_limu_pillar": "ICT"
+      }
+    },
+    {
+      "type": "event",
+      "title": "UoN Alumni Connect",
+      "date": "2025-04-30",
+      "details": {
+        "event_role": "attendee",
+        "mode": "physical",
+        "learnings": "It was a mentorship session on career guidance talking abiut the next steps while in campus and after campus. I learnt that unlearning is a very helpful tool that is not talked about that frequently."
+      }
+    },
+    {
+      "type": "opportunity",
+      "title": "Software Engineering Intern at Microsoft",
+      "date": "2025-04-09",
+      "description": "Changes a few details in my CV by adding a few more descriptions after rewatching the recording of the session",
+      "details": {
+        "organization": "Microsoft",
+        "application_date": "2025-04-09",
+        "outcome_status": "rejected"
+      }
+    },
+    {
+      "type": "consultation",
+      "title": "Consultation 2",
+      "date": "2025-04-12",
+      "details": {
+        "mentor_name": "Seed Consultant Two",
+        "consultation_date": "2025-04-12",
+        "outcome": "Consultation completed with a KamiLimu consultant."
+      }
+    },
+    {
+      "type": "academic",
+      "title": "Network and Distributed Programming: Personal Development lessons",
+      "date": "2025-06-16",
+      "description": "Used the Chunking and Pomodoro technique to revise for a CAT",
+      "details": {
+        "course_name": "Network and Distributed Programming",
+        "kami_limu_pillar": "Personal Development"
+      }
+    },
+    {
+      "type": "event",
+      "title": "UoN Career Fair",
+      "date": "2025-05-09",
+      "details": {
+        "event_role": "attendee",
+        "mode": "physical",
+        "learnings": "The event was related to the Industry-Relevant ICT and Professional Development pillars, as representatives from Savannah Informatics showcased the benefits of their internship program and provided insights into what to expect from the interview process and how to succeed."
+      }
+    },
+    {
+      "type": "opportunity",
+      "title": "Software Engineer at Savannah Informatics",
+      "date": "2025-05-09",
+      "description": "I used the insights from the session about how to answer Interview questions well which allowed me to pass my first round of interviews at the company",
+      "details": {
+        "organization": "Savannah Informatics",
+        "application_date": "2025-05-09",
+        "outcome_status": "accepted"
+      }
+    },
+    {
+      "type": "academic",
+      "title": "Project: Innovation lessons",
+      "date": "2025-09-15",
+      "description": "Used the lessons from innovation sessions to come up with a human centered solution for a problem",
+      "details": {
+        "course_name": "Project",
+        "kami_limu_pillar": "Innovation"
+      }
+    },
+    {
+      "type": "event",
+      "title": "UoN RCC C4D HACKATHON",
+      "date": "2025-07-29",
+      "details": {
+        "event_role": "attendee",
+        "mode": "physical",
+        "learnings": "It was a responsible computing challenge with my team tackling misinformation specifying to misinformation on fitness on instagram. It relates to the innovation track where we used the innovation principles from the problem identification to solution ideation"
+      }
+    },
+    {
+      "type": "opportunity",
+      "title": "Business Intelligence Apprentice at Saracen OMD",
+      "date": "2025-05-08",
+      "description": "I researched about the company and what they do before getting to be Interviewed which helped me answr question on how the role would suit me if I have prior knowledge. The research helped me answer questions satisfactorily and even got compliments about it.",
+      "details": {
+        "organization": "Saracen OMD",
+        "application_date": "2025-05-08",
+        "outcome_status": "accepted"
+      }
+    },
+    {
+      "type": "opportunity",
+      "title": "Software developer at Dragon Fly",
+      "date": "2025-08-24",
+      "description": "I used the cover letter writing skills to write a compelling cover letter to apply for the role",
+      "details": {
+        "organization": "Dragon Fly",
+        "application_date": "2025-08-24",
+        "outcome_status": "applied"
+      }
+    }
+  ]
+}
